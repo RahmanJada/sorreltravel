@@ -1,0 +1,12 @@
+node_modules
+dist
+.DS_Store
+*.local
+.vercel
+
+# Large working/source assets — the site uses the optimised copies in public/
+assets/sorrel-portrait-blue.png
+assets/Image Upscaling*.png
+assets/hero-city.png
+assets/image.png
+assets/leisure-cave-crystal-serenity.png
